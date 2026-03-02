@@ -1,0 +1,405 @@
+/* ========== DASHBOARD MODERNO ELEGANTE ========== */
+
+.ug-dashboard-modern {
+    max-width: 100%;
+    margin: 0 auto;
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Header con Degradado Negro Elegante */
+.ug-dash-header-elegant {
+    background: linear-gradient(180deg, 
+        rgba(0,0,0,0.95) 0%, 
+        rgba(20,20,30,0.9) 50%, 
+        rgba(30,30,40,0.85) 100%
+    );
+    padding: 60px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efecto de brillo sutil */
+.ug-dash-header-elegant::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, 
+        rgba(124,58,237,0.15) 0%, 
+        transparent 70%
+    );
+    animation: shine 8s ease-in-out infinite;
+}
+
+@keyframes shine {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(10%, 10%); }
+}
+
+/* Avatar con Anillo */
+.ug-dash-avatar-section {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 20px;
+}
+
+.ug-avatar-ring {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto;
+    position: relative;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(135deg, #2563EB, #7C3AED);
+    box-shadow: 0 8px 24px rgba(37,99,235,0.5);
+}
+
+.ug-avatar-ring img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgba(0,0,0,0.8);
+}
+
+.ug-verified-ring {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+    animation: pulse-verified-elegant 2.5s ease-in-out infinite;
+}
+
+@keyframes pulse-verified-elegant {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 2px 12px rgba(37,99,235,0.4);
+    }
+    50% {
+        transform: scale(1.08);
+        box-shadow: 0 4px 20px rgba(124,58,237,0.7);
+    }
+}
+
+/* Info del Usuario */
+.ug-dash-user-info {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.ug-dash-display-name {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    color: #fff;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.ug-dash-handle {
+    font-size: 16px;
+    color: rgba(255,255,255,0.75);
+    margin: 0 0 12px;
+    font-weight: 400;
+}
+
+.ug-dash-description {
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Navegación con 3 Botones */
+.ug-dash-navigation {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.ug-nav-btn {
+    background: white;
+    border: none;
+    padding: 20px 10px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+    border-bottom: 3px solid transparent;
+}
+
+.ug-nav-btn:hover {
+    background: #f9fafb;
+}
+
+.ug-nav-btn.active {
+    border-bottom-color: #2563EB;
+    background: #eff6ff;
+}
+
+.ug-nav-btn.active .nav-btn-icon {
+    color: #2563EB;
+}
+
+.ug-nav-btn.active .nav-btn-label {
+    color: #2563EB;
+    font-weight: 600;
+}
+
+.nav-btn-icon {
+    color: #6b7280;
+    transition: color 0.3s;
+}
+
+.nav-btn-label {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+/* Botón Especial "Ser Creador" */
+.nav-btn-special {
+    background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%);
+}
+
+.nav-btn-special .nav-btn-icon {
+    color: #f59e0b;
+}
+
+.nav-btn-special .nav-btn-label {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+}
+
+.nav-btn-special.active {
+    border-bottom-color: #f59e0b;
+    background: #fef3c7;
+}
+
+/* Paneles de Contenido */
+.ug-dash-panels {
+    padding: 24px 16px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.ug-dash-panel {
+    display: none;
+}
+
+.ug-dash-panel.active {
+    display: block;
+    animation: fadeInUp 0.4s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tarjetas de Estadísticas */
+.ug-stats-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border-left: 4px solid;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.card-success { border-left-color: #10b981; }
+.card-warning { border-left-color: #f59e0b; }
+.card-error { border-left-color: #ef4444; }
+
+.stat-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.stat-value {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.card-success .stat-value { color: #10b981; }
+.card-warning .stat-value { color: #f59e0b; }
+.card-error .stat-value { color: #ef4444; }
+
+.stat-label {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* Botones de Acción */
+.ug-actions-row {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.ug-btn-primary,
+.ug-btn-secondary {
+    padding: 16px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.ug-btn-primary {
+    background: linear-gradient(135deg, #2563EB, #7C3AED);
+    color: white;
+    box-shadow: 0 4px 12px rgba(37,99,235,0.3);
+}
+
+.ug-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37,99,235,0.4);
+}
+
+.ug-btn-secondary {
+    background: white;
+    color: #374151;
+    border: 2px solid #e5e7eb;
+}
+
+.ug-btn-secondary:hover {
+    border-color: #2563EB;
+    color: #2563EB;
+}
+
+/* Alertas */
+.ug-alert {
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+    background: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.alert-warning {
+    background: #fffbeb;
+    border-left: 4px solid #f59e0b;
+}
+
+.alert-error {
+    background: #fef2f2;
+    border-left: 4px solid #ef4444;
+}
+
+.alert-icon {
+    font-size: 32px;
+    flex-shrink: 0;
+}
+
+.alert-content h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.alert-content p {
+    margin: 0;
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .ug-dash-header-elegant {
+        padding: 40px 16px 30px;
+    }
+    
+    .ug-avatar-ring {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .ug-dash-display-name {
+        font-size: 24px;
+    }
+    
+    .ug-stats-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .nav-btn-label {
+        font-size: 11px;
+    }
+    
+    .ug-nav-btn {
+        padding: 16px 8px;
+    }
+    
+    .nav-btn-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .ug-dash-display-name {
+        font-size: 22px;
+    }
+    
+    .ug-dash-handle {
+        font-size: 14px;
+    }
+    
+    .stat-value {
+        font-size: 28px;
+    }
+}

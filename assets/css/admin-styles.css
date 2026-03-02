@@ -1,0 +1,327 @@
+/* User Gallery Plugin - Admin Styles */
+
+.ug-admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.ug-admin-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: box-shadow 0.3s;
+}
+
+.ug-admin-card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.ug-admin-media {
+    width: 100%;
+    background: #f5f5f5;
+}
+
+.ug-admin-media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2px;
+}
+
+.ug-admin-media-grid .ug-media-item {
+    position: relative;
+    aspect-ratio: 1;
+    background: #000;
+}
+
+.ug-admin-media-grid img,
+.ug-admin-media-grid video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ug-media-badge {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgba(255,0,0,0.8);
+    color: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.ug-more-files {
+    text-align: center;
+    padding: 10px;
+    background: #f9f9f9;
+    color: #666;
+    font-weight: 600;
+}
+
+.ug-admin-info {
+    padding: 20px;
+}
+
+.ug-admin-info h3 {
+    margin: 0 0 15px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.ug-admin-info .description {
+    margin: 0 0 15px 0;
+    padding: 12px;
+    background: #f9f9f9;
+    border-left: 3px solid #4CAF50;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.ug-admin-meta {
+    margin-bottom: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.ug-admin-meta p {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.ug-admin-meta strong {
+    color: #333;
+}
+
+.ug-admin-meta a {
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.ug-admin-meta a:hover {
+    text-decoration: underline;
+}
+
+.ug-admin-actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.ug-admin-actions button {
+    flex: 1;
+    min-width: 100px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.ug-approve-btn {
+    background: #46b450;
+    color: white;
+}
+
+.ug-approve-btn:hover {
+    background: #3ca042;
+}
+
+.ug-reject-btn {
+    background: #dc3232;
+    color: white;
+}
+
+.ug-reject-btn:hover {
+    background: #c62d2d;
+}
+
+.ug-view-files-btn {
+    background: #0073aa;
+    color: white;
+}
+
+.ug-view-files-btn:hover {
+    background: #005a87;
+}
+
+.ug-admin-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.ug-admin-message {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    display: none;
+}
+
+.ug-admin-message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    display: block;
+}
+
+.ug-admin-message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    display: block;
+}
+
+.ug-admin-card.approved,
+.ug-admin-avatar-card.approved {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.ug-admin-card.rejected,
+.ug-admin-avatar-card.rejected {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+/* ===== FOTOS DE PERFIL ===== */
+
+.ug-admin-avatars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.ug-admin-avatar-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.ug-admin-avatar-image {
+    width: 100%;
+    height: 300px;
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ug-admin-avatar-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.ug-admin-avatar-info {
+    padding: 20px;
+}
+
+.ug-admin-avatar-info h3 {
+    margin: 0 0 5px 0;
+    font-size: 20px;
+    color: #333;
+}
+
+.ug-admin-avatar-info .username {
+    margin: 0 0 15px 0;
+    color: #666;
+    font-size: 16px;
+}
+
+.ug-s3-url-input {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
+
+.ug-s3-url-input label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.ug-s3-url-input input.ug-s3-url {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #4CAF50;
+    border-radius: 4px;
+    font-size: 13px;
+    font-family: monospace;
+}
+
+.ug-s3-url-input small {
+    display: block;
+    margin-top: 5px;
+    color: #666;
+    font-size: 12px;
+}
+
+.ug-temp-url {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #e3f2fd;
+    border-radius: 4px;
+    color: #0073aa;
+    text-decoration: none;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.ug-temp-url:hover {
+    background: #bbdefb;
+}
+
+.ug-approve-avatar-btn {
+    background: #46b450;
+    color: white;
+}
+
+.ug-approve-avatar-btn:hover {
+    background: #3ca042;
+}
+
+.ug-reject-avatar-btn {
+    background: #dc3232;
+    color: white;
+}
+
+.ug-reject-avatar-btn:hover {
+    background: #c62d2d;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .ug-admin-grid {
+        grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .ug-admin-grid,
+    .ug-admin-avatars-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .ug-admin-actions {
+        flex-direction: column;
+    }
+    
+    .ug-admin-actions button {
+        width: 100%;
+    }
+}

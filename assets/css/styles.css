@@ -1,0 +1,818 @@
+/* User Gallery Plugin - Frontend Styles */
+
+/* ===== FORMULARIOS ===== */
+.ug-form {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.ug-form h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #333;
+}
+
+.ug-form-group {
+    margin-bottom: 20px;
+}
+
+.ug-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.ug-form-group input[type="text"],
+.ug-form-group input[type="email"],
+.ug-form-group input[type="password"],
+.ug-form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.ug-form-group input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 2px dashed #ddd;
+    border-radius: 4px;
+    background: #f9f9f9;
+}
+
+.ug-form-group input:focus,
+.ug-form-group textarea:focus {
+    outline: none;
+    border-color: #4CAF50;
+}
+
+.ug-form-group small {
+    display: block;
+    margin-top: 5px;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.ug-button {
+    width: 100%;
+    padding: 14px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.ug-button:hover {
+    background: #45a049;
+}
+
+.ug-button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.ug-button-secondary {
+    background: #666;
+}
+
+.ug-button-secondary:hover {
+    background: #555;
+}
+
+.ug-form-footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+}
+
+.ug-form-footer a {
+    color: #4CAF50;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Mensajes */
+.ug-form-message,
+.ug-notice {
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 4px;
+    display: none;
+}
+
+.ug-form-message.success,
+.ug-notice.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    display: block;
+}
+
+.ug-form-message.error,
+.ug-notice.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    display: block;
+}
+
+/* Vista previa de archivos */
+.ug-files-preview {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.ug-files-preview .ug-preview-item {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    aspect-ratio: 1;
+}
+
+.ug-files-preview img,
+.ug-files-preview video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ug-files-preview .ug-file-type {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+/* Vista previa de avatar */
+.ug-current-avatar,
+.ug-avatar-preview {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.ug-current-avatar img,
+.ug-avatar-preview img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #4CAF50;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* InformaciÃ³n del usuario */
+.ug-user-info {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.ug-user-info h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.ug-user-info a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+.ug-user-info a:hover {
+    text-decoration: underline;
+}
+
+.ug-stats ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+.ug-stats li {
+    padding: 5px 0;
+    color: #555;
+}
+
+/* ===== PERFIL DE USUARIO ===== */
+.ug-profile-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.ug-profile-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #eee;
+}
+
+.ug-profile-avatar img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.ug-profile-info h1 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.ug-username {
+    color: #666;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.ug-user-bio {
+    margin: 15px 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.ug-member-since {
+    color: #999;
+    font-size: 14px;
+}
+
+.ug-profile-stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.ug-stat {
+    text-align: center;
+}
+
+.ug-stat-number {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    color: #4CAF50;
+}
+
+.ug-stat-label {
+    display: block;
+    color: #666;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Grid de publicaciones */
+.ug-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.ug-post-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.ug-post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.ug-post-media {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    background: #f5f5f5;
+}
+
+.ug-post-media img,
+.ug-post-media video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.ug-post-count {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ug-post-content {
+    padding: 15px;
+}
+
+.ug-post-content h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.ug-post-content p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.ug-post-footer {
+    padding: 10px 15px;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ug-post-author a {
+    color: #4CAF50;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.ug-post-date {
+    font-size: 12px;
+    color: #999;
+}
+
+.ug-view-post {
+    color: #4CAF50;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.ug-view-post:hover {
+    text-decoration: underline;
+}
+
+.ug-no-posts {
+    text-align: center;
+    padding: 60px 20px;
+    color: #999;
+    font-size: 18px;
+}
+
+.ug-profile-actions {
+    text-align: center;
+    margin-top: 40px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.ug-profile-actions .ug-button {
+    width: auto;
+    padding: 14px 40px;
+}
+
+/* ===== MODAL ===== */
+.ug-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 99999;
+}
+
+.ug-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+}
+
+.ug-modal-content {
+    position: relative;
+    max-width: 900px;
+    max-height: 90vh;
+    margin: 5vh auto;
+    background: white;
+    border-radius: 8px;
+    overflow-y: auto;
+    padding: 30px;
+}
+
+.ug-modal-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 32px;
+    cursor: pointer;
+    color: #666;
+}
+
+.ug-post-full h2 {
+    margin-top: 0;
+}
+
+.ug-post-media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.ug-media-item img,
+.ug-media-item video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.ug-post-description {
+    margin: 20px 0;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* ===== EDITAR PERFIL ===== */
+.ug-edit-profile-sections {
+    display: grid;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.ug-profile-photo-section,
+.ug-profile-info-section,
+.ug-password-section {
+    max-width: 100%;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .ug-profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .ug-profile-stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .ug-posts-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 15px;
+    }
+    
+    .ug-profile-actions {
+        flex-direction: column;
+    }
+    
+    .ug-profile-actions .ug-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .ug-form {
+        padding: 20px;
+    }
+    
+    .ug-posts-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .ug-modal-content {
+        margin: 0;
+        max-height: 100vh;
+        border-radius: 0;
+    }
+}
+
+
+/* ===== INSIGNIA VERIFICADA ESTILO FACEBOOK/TWITTER ===== */
+.ug-profile-avatar {
+    position: relative;
+}
+
+.ug-verified-badge-profile {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: white;
+    border-radius: 50%;
+    padding: 3px;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+    animation: pulse-verified-blue 2s ease-in-out infinite;
+    z-index: 10;
+}
+
+@keyframes pulse-verified-blue {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 3px 12px rgba(124, 58, 237, 0.6);
+    }
+}
+
+.ug-verified-text-profile {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.verified-badge-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    background: linear-gradient(135deg, #2563EB 0%, #7C3AED 100%);
+    color: white;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-left: 8px;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
+}
+
+/* Efecto hover en la insignia */
+.ug-verified-badge-profile:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.6);
+}
+
+/* Brillo sutil en la insignia */
+.ug-verified-badge-profile svg {
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.3));
+}
+
+
+
+
+
+/* ===================================================
+   ESTILOS OPTIMIZADOS PARA APORTESCASEROS
+   Versión: Minimalista y Profesional
+   =================================================== */
+
+/* ----- BOTÓN LOGIN/LOGOUT ----- */
+
+.ug-login-menu-item a,
+.ug-user-menu-item > a {
+    /* Tamaño y espaciado */
+    padding: 8px 20px !important;
+    min-height: 40px;
+    
+    /* Estilo outline elegante */
+    background: transparent !important;
+    border: 2px solid rgba(102, 126, 234, 0.8) !important;
+    color: #667eea !important;
+    
+    /* Bordes y forma */
+    border-radius: 10px;
+    
+    /* Tipografía */
+    font-weight: 600;
+    font-size: 14px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    
+    /* Transiciones suaves */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Alineación */
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Hover effect */
+.ug-login-menu-item a:hover,
+.ug-user-menu-item > a:hover {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border-color: #667eea !important;
+    color: white !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Icono del botón */
+.ug-login-menu-item a svg {
+    width: 18px;
+    height: 18px;
+    margin-right: 0 !important;
+}
+
+/* ----- USUARIO LOGUEADO ----- */
+
+/* Avatar más compacto */
+.ug-user-avatar img {
+    width: 28px !important;
+    height: 28px !important;
+    border: 2px solid rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Nombre del usuario */
+.ug-user-name {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Flecha dropdown más sutil */
+.ug-dropdown-arrow {
+    width: 10px;
+    height: 10px;
+    opacity: 0.7;
+}
+
+/* ----- DROPDOWN MEJORADO ----- */
+
+.ug-user-menu-item .sub-menu {
+    /* Posición y tamaño */
+    top: calc(100% + 8px);
+    min-width: 200px;
+    
+    /* Estilo */
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    padding: 6px;
+    
+    /* Borde sutil */
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Items del dropdown */
+.ug-user-menu-item .sub-menu a {
+    padding: 10px 14px;
+    font-size: 13px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.ug-user-menu-item .sub-menu a:hover {
+    background: #f8f9fa !important;
+}
+
+/* Item de cerrar sesión */
+.ug-logout-item a {
+    color: #dc2626 !important;
+}
+
+.ug-logout-item a:hover {
+    background: #fee2e2 !important;
+}
+
+/* Divisor */
+.ug-menu-divider {
+    margin: 6px 8px;
+    height: 1px;
+    background: #e5e7eb;
+}
+
+/* ----- RESPONSIVE MOBILE ----- */
+
+@media (max-width: 768px) {
+    /* Botón más compacto */
+    .ug-login-menu-item a,
+    .ug-user-menu-item > a {
+        padding: 6px 14px !important;
+        font-size: 12px;
+        min-height: 36px;
+    }
+    
+    /* Avatar aún más pequeño */
+    .ug-user-avatar img {
+        width: 24px !important;
+        height: 24px !important;
+    }
+    
+    /* Nombre más corto */
+    .ug-user-name {
+        font-size: 12px;
+        max-width: 80px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    
+    /* Dropdown adaptado */
+    .ug-user-menu-item .sub-menu {
+        position: static;
+        box-shadow: none;
+        background: #f9fafb;
+        margin-top: 8px !important;
+        border: none;
+    }
+    
+    .ug-user-menu-item .sub-menu a {
+        padding: 12px 16px;
+    }
+}
+
+/* ----- VERSIÓN ULTRA COMPACTA (opcional) ----- */
+
+@media (max-width: 480px) {
+    /* Opción 1: Ocultar texto en login */
+    .ug-login-menu-item a {
+        padding: 8px !important;
+        min-width: 36px;
+        justify-content: center;
+    }
+    
+    .ug-login-menu-item a svg + * {
+        display: none; /* Oculta el texto "Iniciar Sesión" */
+    }
+    
+    .ug-login-menu-item a svg {
+        margin: 0 !important;
+        width: 20px;
+        height: 20px;
+    }
+    
+    /* Opción 2: Solo avatar para usuario logueado */
+    .ug-user-menu-item > a {
+        padding: 4px !important;
+    }
+    
+    .ug-user-name,
+    .ug-dropdown-arrow {
+        display: none; /* Solo muestra el avatar */
+    }
+}
+
+/* ----- ANIMACIONES EXTRA ----- */
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ug-user-menu-item:hover .sub-menu {
+    animation: slideDown 0.3s ease;
+}
+
+/* Pulse en notificación (opcional) */
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 0 8px rgba(102, 126, 234, 0);
+    }
+}
+
+/* Agregar esta clase manualmente si quieres efecto de notificación */
+.ug-user-menu-item.has-notification > a::after {
+    content: '';
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 8px;
+    height: 8px;
+    background: #ef4444;
+    border-radius: 50%;
+    border: 2px solid white;
+    animation: pulse 2s infinite;
+}
+
+
+
+
